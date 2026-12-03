@@ -49,3 +49,6 @@ next-env.d.ts
 /private-batches/
 /.npm-cache/
 /.wrangler/
+
+# Local hosting linkage and credentials
+.netlify/
