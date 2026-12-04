@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE_NAME, SITE_URL, SITE_DESCRIPTION } from "./lib/seo";
+import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, SOCIAL_IMAGE } from "./lib/seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -14,9 +14,11 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: "Musashi · The prediction-market builder’s briefing",
     description: SITE_DESCRIPTION,
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    images: [SOCIAL_IMAGE.url],
     title: "Musashi · The prediction-market builder’s briefing",
     description: SITE_DESCRIPTION,
   },
